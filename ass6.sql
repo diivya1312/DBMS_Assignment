@@ -183,7 +183,6 @@ ORDER BY total_spent DESC
 LIMIT 1;
 
 
-
 -- 18. Customers who placed orders OR live in seller cities
 SELECT customer_id, name FROM Customers
 WHERE customer_id IN (SELECT customer_id FROM Orders)

@@ -4,7 +4,7 @@ use PCCOE
 
 
 -- 2. Create following Collections
-Teachers Collection (Insert sample documents)
+-- Teachers Collection
 db.Teachers.insertMany([
 { Tname: "Praveen", dno: 1, dname: "COMP", experience: 8, salary: 12000, date_of_joining: new Date("2018-06-10") },
 { Tname: "Amit", dno: 2, dname: "IT", experience: 5, salary: 9000, date_of_joining: new Date("2020-01-15") },
@@ -12,7 +12,7 @@ db.Teachers.insertMany([
 { Tname: "Ravi", dno: 1, dname: "COMP", experience: 3, salary: 8000, date_of_joining: new Date("2022-08-01") }
 ])
 
-Students Collection
+-- Students Collection
 db.Students.insertMany([
 { Sname: "ABC", roll_no: 1, class: "FY" },
 { Sname: "XYZ", roll_no: 2, class: "SY" },
