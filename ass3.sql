@@ -75,4 +75,3 @@ VALUES (108, 'Alex', 'john@example.com', '2002-02-02');
 -- 6. Test the FOREIGN KEY constraint by inserting a student with a CourseID that does not exist in the Courses table
 INSERT INTO Students (StudentID, FirstName, Email, DOB, CourseID)
 VALUES (109, 'Chris', 'chris@example.com', '2002-02-02', 99);
-
